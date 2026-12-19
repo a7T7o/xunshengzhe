@@ -84,6 +84,19 @@ flowchart LR
 - [项目状态与验证边界](docs/状态与验证边界.md)
 - [来源与文件时间说明](docs/来源与文件时间.md)
 
+## ⬇️ 下载完整项目
+
+GitHub 仓库正文只放轻量展示材料；源码、可玩 Demo 和视频放在同一个 Release 中，下载入口如下：
+
+- [打开 Release 下载区](https://github.com/a7T7o/xunshengzhe/releases/tag/showcase-20261220)
+- [下载设计 PDF](https://github.com/a7T7o/xunshengzhe/releases/download/showcase-20261220/xunshengzhe-design.pdf)
+- [下载 UE5.8 源码](https://github.com/a7T7o/xunshengzhe/releases/download/showcase-20261220/ResonanceValley-UE5.8-source.zip)
+- [下载 Windows Demo](https://github.com/a7T7o/xunshengzhe/releases/download/showcase-20261220/ResonanceValley-Windows-Final21.zip)
+- [下载 1 倍速演示视频](https://github.com/a7T7o/xunshengzhe/releases/download/showcase-20261220/ResonanceValley-Fix09e-Journey-1x-1080p.mp4)
+- [下载 2.5 倍速演示视频](https://github.com/a7T7o/xunshengzhe/releases/download/showcase-20261220/ResonanceValley-Fix09e-Journey-2.5x-1080p.mp4)
+
+视频来自现有 Fix09e 自动路线记录，和 Final21 Demo 不是同一构建身份；它用于展示路线过程，不冒充真人完整验收。
+
 ## 当前边界
 
 本仓库是一个独立的作品集展示页，展示设计意图、玩法结构和视觉方案。Final21 的工程与构建身份已有文件级核对；另有临时构建上的自动路线记录，但它不能替代同版本真人试玩。设计文档中的五个阶段是完整方案，不应被理解为五个阶段已经全部完成实装。
