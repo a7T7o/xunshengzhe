@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="循声者：在一座道路断裂的山谷里，用声波、共鸣石与环境机关寻找求援路线。">
+  <title>循声者｜让一道波走完一座山谷</title>
+  <style>
+    :root{color-scheme:dark;--bg:#111c1b;--panel:#1b2925;--paper:#f4f0e6;--muted:#bac7bd;--line:#394c43;--teal:#8ed0b1;--gold:#e8bd76;--max:1080px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--paper);font:16px/1.75 system-ui,"Microsoft YaHei",sans-serif}a{color:var(--teal);text-underline-offset:4px}.wrap{width:min(var(--max),calc(100% - 36px));margin:auto}.nav{padding:22px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:20px}.nav a{text-decoration:none}.hero{padding:76px 0 60px;max-width:850px}.eyebrow{color:var(--gold);font-weight:700;letter-spacing:.08em}.hero h1{font-size:clamp(3rem,8vw,6rem);line-height:1.04;letter-spacing:-.05em;margin:16px 0}.hero p,.lead{color:var(--muted);font-size:1.15rem;max-width:760px}.actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}.button{display:inline-block;background:var(--teal);color:#10211a;padding:11px 18px;border-radius:5px;text-decoration:none;font-weight:750}.button.alt{background:transparent;color:var(--paper);border:1px solid var(--line)}section{padding:56px 0;border-top:1px solid var(--line)}h2{font-size:clamp(2rem,4vw,3.3rem);line-height:1.13;margin:0 0 16px}h3{margin-top:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:var(--panel);border:1px solid var(--line);padding:22px}.card p{color:var(--muted);margin-bottom:0}.route{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:28px}.step{padding:18px;background:var(--panel);border-top:3px solid var(--teal)}.step b{display:block;color:var(--gold);margin-bottom:6px}.visuals{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.visual{margin:0;background:var(--panel);border:1px solid var(--line)}.visual img{display:block;width:100%;height:auto}.visual figcaption{padding:12px 15px;color:var(--muted);font-size:.9rem}.notice{padding:18px 20px;border-left:3px solid var(--gold);background:var(--panel)}footer{padding:36px 0 60px;color:var(--muted)}@media(max-width:760px){.grid,.visuals{grid-template-columns:1fr}.route{grid-template-columns:1fr}.hero{padding:48px 0}.nav{flex-direction:column}}
+  </style>
+</head>
+<body>
+  <header class="wrap" id="top">
+    <nav class="nav" aria-label="项目导航"><strong>循声者</strong><a href="docs/循声者_设计文档.pdf">设计文档 PDF ↓</a></nav>
+    <div class="hero">
+      <span class="eyebrow">第三人称战斗解谜 · UE 原型</span>
+      <h1>让一道波<br>走完一座山谷。</h1>
+      <p>桥在脚下断开，维修员只能绕湖前行。玩家观察波在哪里受阻，移动共鸣石搭出接力路线，让声波改变机关，也让一路查到的线索最终抵达山外。</p>
+      <div class="actions"><a class="button" href="docs/循声者_设计文档.pdf">阅读 8 页设计文档</a><a class="button alt" href="#design">看设计判断</a></div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="design"><span class="eyebrow">核心设计</span><h2>玩家改变的不是波，<br>而是波经过的地方。</h2><p class="lead">共鸣柱发出波，共鸣石只负责接力。玩家不能靠攻击按钮解决一切，而要读懂距离、遮挡、目标状态和敌人位置。</p>
+      <div class="grid">
+        <article class="card"><h3>看出断点</h3><p>从预览路线判断波在哪一跳被挡住，再决定要改变地形、颜色还是接力点。</p></article>
+        <article class="card"><h3>搭出接力</h3><p>搬动没有自有能量的共鸣石，把一条不可达的路径接成可用路线。</p></article>
+        <article class="card"><h3>重新读场</h3><p>敌人既会受声音影响，也可能携带接力石；危险和解法落在同一套规则里。</p></article>
+      </div>
+    </section>
+    <section><span class="eyebrow">关卡路线</span><h2>从隧道敲击，到山脊求援。</h2><p class="lead">五关串在同一座山谷里。玩家每次换路，都同时得到新的机关问题和关于事故的新线索。</p>
+      <div class="route"><div class="step"><b>01 隧道与营地</b>循着敲击找到守家人。</div><div class="step"><b>02 车站与西闸</b>沿湖绕行，学会用波改变水路。</div><div class="step"><b>03 井场与井底</b>把战斗、搬运和水位放进同一条路线。</div><div class="step"><b>04 山背</b>利用高低层和敌人位置重新规划接力。</div><div class="step"><b>05 信号塔</b>把查到的消息送出山谷。</div></div>
+    </section>
+    <section><span class="eyebrow">设计稿选图</span><h2>空间关系要能被读出来。</h2><div class="visuals">
+      <figure class="visual"><img src="media/循声者_山谷总览.png" alt="循声者山谷关卡整体设计图"><figcaption>全谷路线设计稿，不是当前构建实机截图。</figcaption></figure>
+      <figure class="visual"><img src="media/循声者_共鸣门.png" alt="共鸣门机关设计图"><figcaption>共鸣门机关设计稿，不是当前构建实机截图。</figcaption></figure>
+      <figure class="visual"><img src="media/循声者_浮筏桥.png" alt="退水后浮筏连接断轨的设计图"><figcaption>退水与浮筏方案设计稿，不是当前构建实机截图。</figcaption></figure>
+    </div></section>
+    <section><span class="eyebrow">设计文档</span><h2>从核心规则到完整关卡方案。</h2><p class="lead">文档涵盖操作规则、背景设定与攻略、关卡递进、参考游戏体验拆解、玩法建模与数据结构。</p><a class="button" href="docs/循声者_设计文档.pdf">打开《循声者》设计 PDF</a></section>
+    <section><span class="eyebrow">展示快照时间线</span><h2>项目资料独立整理，时间含义说清楚。</h2><div class="notice"><strong>2026-12-19｜《循声者》独立展示快照</strong><br>本日整理项目介绍、设计 PDF、设计稿选图与验证边界，作为单独的作品集仓库快照。它记录展示材料整理时间，不代表游戏只开发了一天或全部在这天完成；PDF 原件字节和元数据未改写。</div></section>
+    <section><span class="eyebrow">当前验证边界</span><div class="notice"><strong>正式构建身份已核对；完整真人路线验收尚未取得。</strong><br>Final21 的关键包文件与冻结交付匹配。Fix09e 自动路线在临时验证构建上通过，不代表 Final21 同版测试或真人试玩。五关是完整设计方案，不等于五关均已实装。<a href="docs/状态与验证边界.md">查看完整验证说明</a></div></section>
+  </main>
+  <footer><div class="wrap">本页仅介绍《循声者》；不包含其他项目。源码与可玩程序因安全、素材许可和干净发布包核验未完成，暂不在此提供。</div></footer>
+</body>
+</html>
