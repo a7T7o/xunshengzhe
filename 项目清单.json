@@ -8,11 +8,11 @@
   "notIncluded": ["UE工程源文件", "可玩二进制", "玩家存档", "原始运行日志"],
   "files": [
     {"path":".gitattributes","bytes":45,"sha256":"8DF22CC43D34BC5CF0E2AE4D1CD11A28AD8073B0E53F3AD51D1D693516D12B32","kind":"文本换行与二进制属性"},
-    {"path":"README.md","bytes":3906,"sha256":"823B7C61B214D7AC59E22191E5BB10811222D4D2EBD22B6A8B2DC45BCD948786","kind":"项目介绍"},
+    {"path":"README.md","bytes":3948,"sha256":"CB8FB373A9D4767BDE4499B1B57562EB6BC019D9F7911CE529B257F32DDD4A7E","kind":"项目介绍"},
     {"path":"docs/循声者_设计文档.pdf","bytes":2271043,"sha256":"9539899FE2C7395C4FBDADB8FCB4BE0EB90D2DE9AEECCF7416B29F98FC18FF82","kind":"8页设计文档，原始PDF字节与元数据保持"},
     {"path":"docs/来源与文件时间.md","bytes":961,"sha256":"77205F33CD4BDA44CEBAF78A1F676308F85FC55D7789248E438D0569A7720A3F","kind":"时间与来源口径"},
     {"path":"docs/状态与验证边界.md","bytes":1077,"sha256":"745006A6390F4991851066692D6D96B83064312B84F8F053F01BADD2041680DD","kind":"构建与验收范围"},
-    {"path":"index.html","bytes":7156,"sha256":"4C311D4D7EDDE4C152BFEB866423504D1F4B2C99EE34B00856CF82B2789FC7C3","kind":"独立项目展示页"},
+    {"path":"index.html","bytes":9073,"sha256":"9F6FE06A5AB66904886D8F8F56527C2D37C2F6B90C10FE2C271C7D0F96F73EF4","kind":"独立项目展示页"},
     {"path":"media/循声者_共鸣门.png","bytes":1663809,"sha256":"4A3874C9A4A27E31BF951E904D9FD4CE2D3DE7E52D9B4F5EB0431886B63542FF","kind":"设计文档选图，不是实机截图"},
     {"path":"media/循声者_山谷总览.png","bytes":1585932,"sha256":"D01D905C697C786843849999141ED0191F1D0BFB2265A4AC44BCC0E9D841DDE0","kind":"设计文档选图，不是实机截图"},
     {"path":"media/循声者_浮筏桥.png","bytes":1333244,"sha256":"61EF225AEB61D94060CDD0FC267AC88E38620D9482B39875204EF887E0AC9E36","kind":"设计文档选图，不是实机截图"}
